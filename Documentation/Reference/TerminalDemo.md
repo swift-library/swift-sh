@@ -11,7 +11,7 @@ in the sandbox's `build.log`. The displayed invocations reuse that build.
 A hidden cleanup step removes the script's build cache; the recorder removes
 its temporary home after each run.
 
-Build swift-sh, then use the `github-readme-design` toolchain's terminal recorder:
+Build swift-sh, then use the organization presentation toolchain's terminal recorder:
 
 ```sh
 swift build -c release
@@ -23,7 +23,7 @@ node <toolchain>/src/cli.ts terminal check --recording-only \
   --assets .github/assets/terminal --executable .build/release/swift-sh
 ```
 
-The toolchain's [local regeneration instructions](https://github.com/showxu/skills/blob/master/skills/github-readme-design/references/renderers.md#local-regeneration)
+The organization presentation toolchain's local regeneration instructions
 describe its Node version, installation, and rendering commands. Use the
 organization's accepted DESIGN and fonts to render `terminal-light.svg` and
 `terminal-dark.svg` beside the recording. The README selects the matching
